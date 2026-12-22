@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Le Cercle des Alliés : une association basée à Abidjan, engagée dans la solidarité, l’entraide et les initiatives collectives." />
+    <meta name="theme-color" content="#fbf9f2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_CI" />
+    <meta property="og:title" content="Le Cercle des Alliés" />
+    <meta property="og:description" content="Solidarité, engagement et initiatives collectives à Abidjan." />
+    <title>Contact · Le Cercle des Alliés</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+  <body>
+  <a class="skip-link" href="#accueil">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Le Cercle des Alliés, accueil">
+        <img class="brand-logo" src="logo.png" alt="Logo du Cercle des Alliés" />
+        <span>Le Cercle<br /><strong>des Alliés</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir ou fermer le menu">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="actions.html">Nos actions</a><a href="gouvernance.html">Gouvernance</a><a href="contact.html" class="active" aria-current="page">Contact</a><a href="contact.html#don" class="nav-cta nav-donate">Faire un don</a></nav>
+    </header>
+
+    <main id="accueil" tabindex="-1">
+<section id="don" class="section donation-section" aria-labelledby="don-title">
+        <div class="donation-copy">
+          <p class="section-label">Soutenir nos initiatives</p>
+          <h2 id="don-title">Votre don peut faire grandir nos actions.</h2>
+          <p>Chaque contribution aide le Cercle des Alliés à renforcer la solidarité, accompagner ses membres et faire avancer ses projets collectifs.</p>
+          <p class="donation-note">Vous souhaitez contribuer ? Contactez-nous sur WhatsApp : nous vous communiquerons les modalités de don et les informations de paiement officielles.</p>
+          <a class="button donation-button" href="https://wa.me/2250758020239?text=Bonjour%2C%20je%20souhaite%20faire%20un%20don%20au%20Cercle%20des%20Alli%C3%A9s.%20Merci%20de%20m%E2%80%99indiquer%20les%20modalit%C3%A9s%20de%20contribution." target="_blank" rel="noopener noreferrer">Faire un don sur WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+        <aside class="donation-aside" aria-label="Notre engagement">
+          <span class="donation-icon" aria-hidden="true">♥</span>
+          <strong>Un geste de solidarité.</strong>
+          <span>Un impact collectif.</span>
+        </aside>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <p class="eyebrow">Le Cercle des Alliés</p>
+        <h2>Ensemble, faisons grandir<br />nos initiatives.</h2>
+        <p>Vous souhaitez rejoindre l’association ou en savoir plus sur nos activités ? Écrivez-nous.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:associationlecercledesallies@gmail.com?subject=Demande%20d%27information">Nous contacter</a>
+          <a class="button contact-whatsapp" href="https://wa.me/2250758020239?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20le%20Cercle%20des%20Alli%C3%A9s." target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="contact-note"><a href="mailto:associationlecercledesallies@gmail.com">associationlecercledesallies@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html"><img class="brand-logo" src="logo.png" alt="Logo du Cercle des Alliés" /><span>Le Cercle des Alliés</span></a>
+      <span>© <span id="year"></span> Le Cercle des Alliés</span>
+    </footer>
+    <dialog id="portal-dialog">
+      <button type="button" class="close-dialog" aria-label="Fermer la fenêtre">×</button>
+      <p class="section-label">Espace Bureau</p>
+      <h2>Accès sécurisé en préparation</h2>
+      <p>La gestion des membres et des finances ne sera accessible qu’aux responsables autorisés. L’authentification et la base de données seront activées avant son ouverture.</p>
+    </dialog>
+    <button type="button" class="button button-primary ai-open" hidden>Une question ?</button>
+    <section class="ai-panel" role="dialog" aria-modal="false" aria-labelledby="ai-title" hidden>
+      <div class="ai-head"><strong id="ai-title">Assistant IA du Cercle</strong><button type="button" aria-label="Fermer">×</button></div>
+      <div class="ai-log" aria-live="polite" aria-relevant="additions text"><p>Bonjour ! Posez-moi une question sur l’association. Je suis une IA et je peux me tromper.</p></div>
+      <form class="ai-form"><label class="visually-hidden" for="ai-question">Votre question</label><input id="ai-question" name="question" autocomplete="off" aria-label="Votre question" placeholder="Votre question…" maxlength="500" /><button class="button button-primary">Envoyer</button></form>
+    </section>
+    <script src="app.js" defer></script>
+</body>
+</html>

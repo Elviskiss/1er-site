@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Le Cercle des Alliés : une association basée à Abidjan, engagée dans la solidarité, l’entraide et les initiatives collectives." />
+    <meta name="theme-color" content="#fbf9f2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_CI" />
+    <meta property="og:title" content="Le Cercle des Alliés" />
+    <meta property="og:description" content="Solidarité, engagement et initiatives collectives à Abidjan." />
+    <title>Gouvernance · Le Cercle des Alliés</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+  <body>
+  <a class="skip-link" href="#accueil">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Le Cercle des Alliés, accueil">
+        <img class="brand-logo" src="logo.png" alt="Logo du Cercle des Alliés" />
+        <span>Le Cercle<br /><strong>des Alliés</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir ou fermer le menu">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="actions.html">Nos actions</a><a href="gouvernance.html" class="active" aria-current="page">Gouvernance</a><a href="contact.html">Contact</a><a href="contact.html#don" class="nav-cta nav-donate">Faire un don</a></nav>
+    </header>
+
+    <main id="accueil" tabindex="-1">
+<section id="fonctionnement" class="section governance">
+        <div>
+          <p class="section-label">Notre fonctionnement</p>
+          <h2>Une gestion claire, au service de tous.</h2>
+          <p>Le Bureau exécutif organise les activités et la gestion quotidienne. L’Assemblée générale définit les grandes décisions, tandis que le commissariat aux comptes veille à la transparence financière.</p>
+        </div>
+        <div class="governance-list">
+          <div><strong>Assemblée générale</strong><span>Décisions et orientations</span></div>
+          <div><strong>Bureau exécutif</strong><span>Gestion et administration</span></div>
+          <div><strong>Commissariat aux comptes</strong><span>Contrôle financier</span></div>
+          <div><strong>Comité des sages</strong><span>Conseil et médiation</span></div>
+        </div>
+      </section>
+
+      <section class="section portal">
+        <div>
+          <p class="section-label">Espace privé</p>
+          <h2>Un tableau de bord pour le Bureau exécutif.</h2>
+          <p>Le futur espace de gestion permettra de suivre les membres, cotisations, réunions, activités et documents dans un environnement protégé.</p>
+        </div>
+        <button class="button button-dark" id="portal-button">Accéder à l’espace Bureau</button>
+      </section>
+
+      </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html"><img class="brand-logo" src="logo.png" alt="Logo du Cercle des Alliés" /><span>Le Cercle des Alliés</span></a>
+      <span>© <span id="year"></span> Le Cercle des Alliés</span>
+    </footer>
+    <dialog id="portal-dialog" aria-labelledby="bureau-titre">
+      <button type="button" class="close-dialog" aria-label="Fermer la fenêtre">×</button>
+      <p class="section-label">Espace Bureau</p>
+      <h2 id="bureau-titre">Connexion</h2>
+      <form class="bureau-form" method="post">
+        <label>Identifiant<input name="identifiant" autocomplete="username" autocapitalize="none" required maxlength="80" /></label>
+        <label>Mot de passe<input name="motDePasse" type="password" autocomplete="current-password" required maxlength="200" /></label>
+        <button class="button button-primary">Se connecter</button>
+      </form>
+      <div class="bureau-ok" hidden><p>Vous êtes connecté. Le tableau de bord est en préparation.</p><button type="button" class="button button-primary">Se déconnecter</button></div>
+      <p class="bureau-msg" role="status"></p>
+    </dialog>
+    <button type="button" class="button button-primary ai-open" hidden>Une question ?</button>
+    <section class="ai-panel" role="dialog" aria-modal="false" aria-labelledby="ai-title" hidden>
+      <div class="ai-head"><strong id="ai-title">Assistant IA du Cercle</strong><button type="button" aria-label="Fermer">×</button></div>
+      <div class="ai-log" aria-live="polite" aria-relevant="additions text"><p>Bonjour ! Posez-moi une question sur l’association. Je suis une IA et je peux me tromper.</p></div>
+      <form class="ai-form"><label class="visually-hidden" for="ai-question">Votre question</label><input id="ai-question" name="question" autocomplete="off" aria-label="Votre question" placeholder="Votre question…" maxlength="500" /><button class="button button-primary">Envoyer</button></form>
+    </section>
+    <script src="app.js" defer></script>
+<script src="bureau.js" defer></script>
+</body>
+</html>

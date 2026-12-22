@@ -1,0 +1,57 @@
+LE CERCLE DES ALLIÉS — VERSION V8 AMÉLIORÉE
+
+Contenu
+- index.html, actions.html, gouvernance.html, contact.html : les quatre pages
+- style.css, app.js, logo.png : fichiers communs (à envoyer aussi sur GitHub)
+- api/chat.js : endpoint serveur de l'assistant IA
+- vercel.json : en-têtes de sécurité HTTP
+- package.json : configuration Node ESM
+
+DÉPLOIEMENT SUR VERCEL
+1. Importer les fichiers dans un dépôt GitHub.
+2. Importer le dépôt dans Vercel.
+3. Configurer les variables d'environnement :
+   - ANTHROPIC_API_KEY : clé API Anthropic (obligatoire pour l'assistant)
+   - ANTHROPIC_MODEL : identifiant de modèle autorisé sur votre compte (facultatif)
+   - UPSTASH_REDIS_REST_URL : URL REST Upstash Redis (fortement recommandé en production)
+   - UPSTASH_REDIS_REST_TOKEN : jeton REST Upstash Redis (fortement recommandé en production)
+4. Déployer puis tester le site et /api/chat.
+
+SÉCURITÉ DE L'ASSISTANT
+- Validation des messages, taille et nombre de messages limités.
+- Limitation à 8 requêtes par minute et par IP.
+- Quota partagé Upstash Redis si les deux variables UPSTASH sont renseignées.
+- Sans Upstash, limitation en mémoire de secours : elle n'est pas fiable entre plusieurs instances serverless.
+- La clé Anthropic ne doit jamais être placée dans le navigateur ou dans Git.
+- Définir également une limite de dépense dans la console Anthropic.
+
+À SAVOIR
+L'espace Bureau reste volontairement une page d'information : aucun système de connexion ni aucune base de données de membres n'étaient fournis. Ne pas y stocker de données personnelles avant de développer l'authentification et les autorisations côté serveur.
+
+
+AMÉLIORATIONS V8
+- Correction des liens d'accès direct au contenu sur les quatre pages.
+- Navigation mobile avec fermeture au clavier et clic extérieur.
+- Onglets accessibles au clavier (flèches, Début, Fin).
+- Assistant IA initialisé de manière défensive, avec retours accessibles et gestion des erreurs.
+- Dialogue Bureau avec fermeture et restitution du focus.
+- Barre de progression optimisée avec requestAnimationFrame.
+- Métadonnées robots/Open Graph et viewport adaptés aux mobiles.
+- En-têtes HTTP renforcés avec Content Security Policy et ajout de robots.txt.
+- Améliorations CSS pour lecteurs d'écran, zones tactiles et petits écrans.
+
+AVANT MISE EN PRODUCTION
+- Configurer ANTHROPIC_API_KEY et les variables Upstash dans Vercel.
+- Vérifier que le modèle Anthropic est autorisé sur le compte.
+- Renseigner le domaine public pour créer les URL canoniques et le sitemap exacts.
+- Tester sur le domaine HTTPS après déploiement.
+- L'espace Bureau reste informatif : aucune authentification ni base de membres n'est créée dans cette version.
+
+CONNEXION À L'ESPACE BUREAU (remplace les mentions ci-dessus sur l'absence d'authentification)
+Dans Vercel, ajouter trois variables d'environnement puis redéployer :
+- BUREAU_LOGIN : l'identifiant choisi
+- BUREAU_MOT_DE_PASSE : au moins 12 caractères
+- BUREAU_SECRET : au moins 32 caractères aléatoires, différents du mot de passe
+Session d'une heure, 5 essais par 15 minutes et par adresse IP (limite fiable avec Upstash).
+Un seul compte partagé. Envoyer aussi api/bureau.js et bureau.js sur GitHub.
+Toute future donnée privée doit être servie par une API qui vérifie la session, jamais écrite dans les pages HTML.

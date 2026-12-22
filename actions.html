@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Le Cercle des Alliés : une association basée à Abidjan, engagée dans la solidarité, l’entraide et les initiatives collectives." />
+    <meta name="theme-color" content="#fbf9f2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_CI" />
+    <meta property="og:title" content="Le Cercle des Alliés" />
+    <meta property="og:description" content="Solidarité, engagement et initiatives collectives à Abidjan." />
+    <title>Nos actions · Le Cercle des Alliés</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+  <body>
+  <a class="skip-link" href="#accueil">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Le Cercle des Alliés, accueil">
+        <img class="brand-logo" src="logo.png" alt="Logo du Cercle des Alliés" />
+        <span>Le Cercle<br /><strong>des Alliés</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir ou fermer le menu">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="actions.html" class="active" aria-current="page">Nos actions</a><a href="gouvernance.html">Gouvernance</a><a href="contact.html">Contact</a><a href="contact.html#don" class="nav-cta nav-donate">Faire un don</a></nav>
+    </header>
+
+    <main id="accueil" tabindex="-1">
+<section id="actions" class="section actions-section">
+        <div class="section-heading">
+          <p class="section-label">Agir ensemble</p>
+          <h2>Nos actions donnent du sens à notre engagement.</h2>
+          <p class="actions-intro">Découvrez les grands axes qui orientent notre engagement collectif.</p>
+        </div>
+        <div class="action-tabs" role="tablist" aria-label="Domaines d’action">
+          <button class="action-tab is-active" id="tab-solidarite" role="tab" aria-selected="true" aria-controls="panel-solidarite" tabindex="0" data-tab="solidarite"><span>01</span> Solidarité</button>
+          <button class="action-tab" id="tab-projets" role="tab" aria-selected="false" aria-controls="panel-projets" tabindex="-1" data-tab="projets"><span>02</span> Projets collectifs</button>
+          <button class="action-tab" id="tab-opportunites" role="tab" aria-selected="false" aria-controls="panel-opportunites" tabindex="-1" data-tab="opportunites"><span>03</span> Opportunités</button>
+        </div>
+        <div class="action-panels">
+          <article class="action-panel is-active" id="panel-solidarite" role="tabpanel" aria-labelledby="tab-solidarite" tabindex="0">
+            <div class="panel-index">01 / NOS PRIORITÉS</div><div><h3>La solidarité au cœur de nos relations.</h3><p>Accompagner les membres dans les moments importants de la vie, renforcer les liens et faire vivre une entraide concrète au sein de l’association.</p><a class="panel-link" href="contact.html">Échanger avec l’association <span aria-hidden="true">↗</span></a></div><div class="panel-symbol" aria-hidden="true">✳</div>
+          </article>
+          <article class="action-panel" id="panel-projets" role="tabpanel" aria-labelledby="tab-projets" tabindex="0" hidden>
+            <div class="panel-index">02 / NOS PRIORITÉS</div><div><h3>Construire des projets qui rassemblent.</h3><p>Faire émerger des idées, organiser des initiatives communes et développer des activités génératrices de revenus au bénéfice des membres.</p><a class="panel-link" href="contact.html">Proposer une idée <span aria-hidden="true">↗</span></a></div><div class="panel-symbol" aria-hidden="true">⌂</div>
+          </article>
+          <article class="action-panel" id="panel-opportunites" role="tabpanel" aria-labelledby="tab-opportunites" tabindex="0" hidden>
+            <div class="panel-index">03 / NOS PRIORITÉS</div><div><h3>Faire grandir les compétences et les opportunités.</h3><p>Encourager les partenariats, le partage d’expérience, le développement des compétences et les perspectives de création d’emplois.</p><a class="panel-link" href="contact.html">Entrer en relation <span aria-hidden="true">↗</span></a></div><div class="panel-symbol" aria-hidden="true">↗</div>
+          </article>
+        </div>
+      </section>
+
+      </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html"><img class="brand-logo" src="logo.png" alt="Logo du Cercle des Alliés" /><span>Le Cercle des Alliés</span></a>
+      <span>© <span id="year"></span> Le Cercle des Alliés</span>
+    </footer>
+    <dialog id="portal-dialog">
+      <button type="button" class="close-dialog" aria-label="Fermer la fenêtre">×</button>
+      <p class="section-label">Espace Bureau</p>
+      <h2>Accès sécurisé en préparation</h2>
+      <p>La gestion des membres et des finances ne sera accessible qu’aux responsables autorisés. L’authentification et la base de données seront activées avant son ouverture.</p>
+    </dialog>
+    <button type="button" class="button button-primary ai-open" hidden>Une question ?</button>
+    <section class="ai-panel" role="dialog" aria-modal="false" aria-labelledby="ai-title" hidden>
+      <div class="ai-head"><strong id="ai-title">Assistant IA du Cercle</strong><button type="button" aria-label="Fermer">×</button></div>
+      <div class="ai-log" aria-live="polite" aria-relevant="additions text"><p>Bonjour ! Posez-moi une question sur l’association. Je suis une IA et je peux me tromper.</p></div>
+      <form class="ai-form"><label class="visually-hidden" for="ai-question">Votre question</label><input id="ai-question" name="question" autocomplete="off" aria-label="Votre question" placeholder="Votre question…" maxlength="500" /><button class="button button-primary">Envoyer</button></form>
+    </section>
+    <script src="app.js" defer></script>
+</body>
+</html>
