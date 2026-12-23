@@ -226,3 +226,16 @@ dialog { width:min(500px,calc(100% - 28px)); border-radius:22px; padding:42px; }
 .bureau-form label{display:grid;gap:6px;font-weight:600}
 .bureau-form input{width:100%;box-sizing:border-box;font:16px "DM Sans",sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px}
 .bureau-msg{margin:12px 0 0;font-weight:600}
+
+/* v10 : corrections */
+footer .brand{color:#fff}
+footer .footer-brand .brand-logo{mix-blend-mode:normal}
+.site-header .main-nav a[aria-current]{color:#fff}
+.site-header .main-nav a[aria-current]::after{display:none}
+.ai-note{margin:0;padding:0 14px 10px;font-size:.72rem;line-height:1.4;color:#526477;background:#fff}
+.text-link,.contact-note a{display:inline-block;padding-block:8px}
+@media(max-width:600px){
+.ai-open{width:52px;height:52px;min-height:0;padding:0;border-radius:50%;font-size:0}
+.ai-open::after{content:"?";font-size:1.4rem}
+.ai-open[hidden]{display:none}
+}

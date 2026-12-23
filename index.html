@@ -2,6 +2,8 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="robots" content="index, follow" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="Le Cercle des Alliés : une association basée à Abidjan, engagée dans la solidarité, l’entraide et les initiatives collectives." />
@@ -10,10 +12,18 @@
     <meta property="og:locale" content="fr_CI" />
     <meta property="og:title" content="Le Cercle des Alliés" />
     <meta property="og:description" content="Solidarité, engagement et initiatives collectives à Abidjan." />
+    <link rel="canonical" href="https://elviskiss.github.io/cercle-des-allies/" />
+    <meta property="og:url" content="https://elviskiss.github.io/cercle-des-allies/" />
+    <meta property="og:image" content="https://elviskiss.github.io/cercle-des-allies/partage.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>Accueil · Le Cercle des Alliés</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="apple-touch-icon" href="logo.png" />
     <link rel="stylesheet" href="style.css" />
 </head>
   <body>
@@ -66,18 +76,6 @@
       <a class="brand footer-brand" href="index.html"><img class="brand-logo" src="logo.png" alt="Logo du Cercle des Alliés" /><span>Le Cercle des Alliés</span></a>
       <span>© <span id="year"></span> Le Cercle des Alliés</span>
     </footer>
-    <dialog id="portal-dialog">
-      <button type="button" class="close-dialog" aria-label="Fermer la fenêtre">×</button>
-      <p class="section-label">Espace Bureau</p>
-      <h2>Accès sécurisé en préparation</h2>
-      <p>La gestion des membres et des finances ne sera accessible qu’aux responsables autorisés. L’authentification et la base de données seront activées avant son ouverture.</p>
-    </dialog>
-    <button type="button" class="button button-primary ai-open" hidden>Une question ?</button>
-    <section class="ai-panel" role="dialog" aria-modal="false" aria-labelledby="ai-title" hidden>
-      <div class="ai-head"><strong id="ai-title">Assistant IA du Cercle</strong><button type="button" aria-label="Fermer">×</button></div>
-      <div class="ai-log" aria-live="polite" aria-relevant="additions text"><p>Bonjour ! Posez-moi une question sur l’association. Je suis une IA et je peux me tromper.</p></div>
-      <form class="ai-form"><label class="visually-hidden" for="ai-question">Votre question</label><input id="ai-question" name="question" autocomplete="off" aria-label="Votre question" placeholder="Votre question…" maxlength="500" /><button class="button button-primary">Envoyer</button></form>
-    </section>
     <script src="app.js" defer></script>
 </body>
 </html>
